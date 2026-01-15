@@ -1,0 +1,80 @@
+.Header{
+    background-color: blue;
+    height:  80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    font-size: 32px;
+}
+.container{
+    display: grid;
+    grid:100px 200px 200px / repeat(3,200px );
+    gap:20px;
+    
+}
+.center{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+.container div{
+    background-color: green;
+}
+.desktop-text{
+    grid-column-start: 1;
+    grid-column-end: 4;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.tablet-text{
+    display: none;
+}
+.mobile-text{
+    display: none;
+}
+
+@media screen and (min-width: 403px) and (max-width: 834px){
+    .desktop-text{
+        display: none;
+    }
+    .tablet-text{
+        display: block;
+
+        grid-column-start:1;
+        grid-column-end: 2;
+    }
+    
+}
+@media screen and (max-width: 402px){
+    .desktop-text{
+        display: none;
+    }
+    .tablet-text{
+        display: none;
+    }
+    .mobile-text{
+        display: block;
+       
+    }
+    .container{
+        display: grid;
+        grid-template-columns:200px ;
+        grid-template-rows: repeat(7,200px);
+        
+    }
+    
+}
+.footer{
+    background-color: blue;
+    height:  80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:white;
+    font-size: 32px;
+    margin-top: 50px;
+
+}

@@ -1,0 +1,522 @@
+.allinone{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.all{
+    background-color: rgba(0, 0, 0, 0.959);
+    width: 1280px;
+    height: 4797px;
+}
+.car {
+    width: 1280px;
+    height: 879px;
+    color: white;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.car .car1 h1{
+    font-size: 36px;
+    text-align: center;
+}
+.car .car1 h3{
+    font-size: 24px;
+    text-align: center;
+}
+.car .car1 .re{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.car .car1 .re img{
+    width: 20px;
+    height: 20px;
+}
+.car .car1 img{
+    width: 380px;
+    height: 222.22px;
+}
+.car .car1 .re span {
+    font-size: 16px;
+    
+    text-align: center;
+}
+.car button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.datacar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.machine{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.machine .one img{
+    margin-right: 50px;
+    width: 480px;
+    height: 320.14px;
+}
+.machine .one p{
+    margin-top: 20px;
+}
+.machine .one button{
+    width: 149px;
+    height: 50px;
+    margin-top: 40px;
+}
+
+.choose{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: rgb(0, 0, 0);
+}
+
+.choose .pic{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    grid-template-rows: 328px 1fr;
+    gap: 100px;
+   
+}
+
+.choose .pic_one{
+    width: 258px;
+    height: 328px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    background-color: rgb(0, 0, 0);
+    grid-column: 1/2;
+}
+.choose .pic_one h5{
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: 24px;
+    
+}
+.choose .pic_one span{
+    margin-left: 20px;
+    font-size: 16px;
+    
+}
+.choose .pic_one .A {
+    display: flex;
+    margin-top: 20px;
+}
+.choose .pic_one .a{
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.choose .pic_one .a p{
+    font-size: 13px;
+}
+.choose .pic_one .a img{
+    width: 16px;
+    height: 16px;
+}
+.choose .pic_one .b{
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.choose .pic_one .b p{
+    font-size: 13px;
+}
+.choose .pic_one .b img{
+    width: 16px;
+    height: 16px;
+}
+.choose .pic_one .c{
+    margin-top: 10px;
+    margin-left: 20px;
+    display: flex;
+    
+}
+.choose .pic_one .c p{
+    font-size: 13px;
+}
+.choose .pic_one .c img{
+    width: 16px;
+    height: 16px;
+}
+.choose .pic_one .black img{
+    margin-top: 30px;
+    margin-left: 60px;
+    width: 180px;
+    height: 80.64px;
+}
+.choose .pic_two{
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    background-color: rgb(0, 0, 0);
+    grid-column: 2/3;
+    width: 258px;
+    height: 328px;
+}
+.choose .pic_two h5{
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: 24px;
+    
+}
+.choose .pic_two span{
+    margin-left: 20px;
+    font-size: 16px;
+    
+}
+.choose .pic_two .A {
+    display: flex;
+    margin-top: 20px;
+}
+.choose .pic_two .a{
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.choose .pic_two .a p{
+    font-size: 13px;
+}
+.choose .pic_two .a img{
+    width: 16px;
+    height: 16px;
+}
+.choose .pic_two .b{
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.choose .pic_two .b p{
+    font-size: 13px;
+}
+.choose .pic_two .b img{
+    width: 16px;
+    height: 16px;
+}
+.choose .pic_two .c{
+    margin-top: 10px;
+    margin-left: 20px;
+    display: flex;
+    
+}
+.choose .pic_two .c p{
+    font-size: 13px;
+}
+.choose .pic_two .c img{
+    width: 16px;
+    height: 16px;
+}
+.choose .pic_two .black img{
+    margin-top: 30px;
+    margin-left: 60px;
+    width: 180px;
+    height: 80.64px;
+}
+.choose .pic_three{
+    width: 258px;
+    height: 328px;
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    background-color: rgb(0, 0, 0);
+    grid-column: 3/4;
+}
+.choose .pic_three h5{
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: 24px;
+    
+}
+.choose .pic_three span{
+    margin-left: 20px;
+    font-size: 16px;
+    
+}
+.choose .pic_three .A {
+    display: flex;
+    margin-top: 20px;
+}
+.choose .pic_three .a{
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.choose .pic_three .a p{
+    font-size: 13px;
+}
+.choose .pic_three .a img{
+    width: 16px;
+    height: 16px;
+}
+.choose .pic_three .b{
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.choose .pic_three .b p{
+    font-size: 13px;
+}
+.choose .pic_three .b img{
+    width: 16px;
+    height: 16px;
+}
+.choose .pic_three .c{
+    margin-top: 10px;
+    margin-left: 20px;
+    display: flex;
+    
+}
+.choose .pic_three .c p{
+    font-size: 13px;
+}
+.choose .pic_three .c img{
+    width: 16px;
+    height: 16px;
+}
+.choose .pic_three .black img{
+    margin-top: 30px;
+    margin-left: 60px;
+    width: 180px;
+    height: 80.64px;
+}
+.choose .pic_four{
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    background-color: rgb(0, 0, 0);
+    grid-column: 2/3;
+    width: 258px;
+    height: 328px;
+    grid-column: 1/2;
+}
+.choose .pic_four h5{
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: 24px;
+    
+}
+.choose .pic_four span{
+    margin-left: 20px;
+    font-size: 16px;
+    
+}
+.choose .pic_five{
+    border: 2px solid darkblue;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    background-color: rgb(0, 0, 0);
+    grid-column: 2/3;
+    width: 258px;
+    height: 328px;
+}
+.choose .pic_five h5{
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: 24px;
+    
+    
+}
+.choose .pic_five span{
+    margin-left: 20px;
+    font-size: 16px;
+    
+}
+
+.choose .pic_two .black1 img{
+   
+    margin-left: 40px;
+    width: 180px;
+    height: 95.52px;
+}
+.choose .pic_one .black1 img{
+   
+    margin-left: 40px;
+    width: 180px;
+    height: 95.52px;
+}
+.choose .pic_three .black1 img{
+   
+    margin-left: 40px;
+    width: 180px;
+    height: 95.52px;
+}
+.choose .pic_four .black1 img{
+   
+    margin-left: 40px;
+    width: 180px;
+    height: 95.52px;
+}
+.choose .pic_five .black1 img{
+   
+    margin-left: 40px;
+    width: 180px;
+    height: 95.52px;
+}
+.more{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mag{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    
+}
+.mag .cat img{
+    width: 52px;
+    height: 52px;
+    margin-right: 40px;
+    
+}
+
+.log1 h4{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    margin-top: 80px;
+}
+
+.log h4{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+.subscribe{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.subscribe .one1 img{
+    margin-right: 50px;
+    width: 450px;
+    height: 201px;
+}
+.subscribe .one1 p{
+    margin-top: 20px;
+}
+.subscribe .one1 button{
+    width: 149px;
+    height: 50px;
+    margin-top: 40px;
+}
+
+.masda{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.myicon{
+    background-color: rgba(0, 0, 0, 0.311);
+    width: 1280px;
+    height: 291px;
+    
+}
+.icon{
+    display: flex;
+    margin-top: 50px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.icon .i img{
+    width: 111px;
+    height: 34px;
+    margin-top: 50px;
+    
+}
+
+.icon .i p{
+    margin-top: 50px;
+    color: gray;
+}
+
+
+.icon .use h2{
+    font-size: 20px;
+    margin-top: 100px;
+    color: white;
+}
+.icon .use p{
+    margin-top: 15px;
+    font-size: 16px;
+    color: gray;
+}
+
+.icon .contact h2{
+    color: white;
+    font-size: 20px;
+    margin-top: 100px;
+}
+.icon .contact p{
+    margin-top: 15px;
+    font-size: 16px;
+    color: gray;
+}
+.icon .follow h2{
+    color: white;
+    font-size: 20px;
+}
+.icon .follow img{
+    width: 50px;
+    height: 50px;
+    padding: 10px;
+    margin-top: 20px;
+}
+.icon .follow .us {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.r{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 180px;
+    font-size: 15px;
+    color: gray;
+}
+    
+
+.r img{
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+    
+}
