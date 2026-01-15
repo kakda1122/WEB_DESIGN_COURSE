@@ -1,0 +1,36 @@
+.container{
+    height: 100vh;
+    display: grid;
+    grid-template-rows: 100px 100px 200px 200px 100px;
+    grid-template-columns: 1fr 2fr;
+    gap: 10px;
+}
+.container > div{
+    color: white;
+    font-size: 34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header{
+    grid-column: 1/3;
+    background-color: darkturquoise;
+}
+.nav{
+    grid-column: 1/3;
+    background-color: deeppink;
+}
+.aside{
+    grid-row: 3/5;
+    background-color: lightsalmon;
+}
+.content{
+   background-color: darkslategrey;
+}
+.section{
+    background-color:blue;
+}
+.footer{
+    grid-column: 1/3;
+    background-color: darkslategrey;
+}

@@ -1,0 +1,48 @@
+.calculate {
+    width: 512px;
+ display: grid;
+ grid :repeat(6,100px)/repeat(4,120px);
+ background-color: blue;
+ gap: 10px;
+ padding: 20px;
+    border-radius: 10px;
+}
+.calculate {
+    background-color: black;
+}
+.calculate > div{
+    color: white;
+    font-size: 34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.screen {
+    background-color: darkslategrey;
+    grid-column: 1/5;
+}
+.C{
+    background-color: red;
+    color: black;
+}
+.sign {
+    background-color: deeppink;
+    color: black;
+}
+.num{
+    background-color: lightsalmon;
+    color: black;
+}
+.equal {
+    grid-row: 4/7;
+    grid-column: 4/5;
+    background-color: blue;
+    color: black;
+}
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 34px;
+    color: white;
+}
