@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+  <h1>Todo List</h1>
+  <hr>
+  <input class="inputTask" type="text" placeholder="Enter new task..." />
+  <button class="addNewTasks">New Task</button>
+
+  <div class="allTask"></div>
+
+  <script>
+    document.querySelector(".addNewTasks").onclick = function () {
+      let inputTask = document.querySelector(".inputTask").value.trim();
+      if (inputTask === "") return; // prevent empty task
+
+      let newTask = document.createElement("div");
+
+      let trashIcon = document.createElement("span");
+      trashIcon.innerHTML = "🗑";
+
+      let checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+
+      let task = document.createElement("label");
+      task.innerHTML = inputTask;
+
+      newTask.appendChild(trashIcon);
+      newTask.appendChild(checkbox);
+      newTask.appendChild(task);
+
+      document.querySelector(".allTask").appendChild(newTask);
+
+      document.querySelector(".inputTask").value = "";
+
+      trashIcon.onclick = function () {
+        document.querySelector(".allTask").removeChild(newTask);
+      };
+
+      checkbox.addEventListener("change", function () {
+        if (checkbox.checked) {
+          task.style.textDecoration = "line-through";
+          task.style.color = "#999";
+        } else {
+          task.style.textDecoration = "none";
+          task.style.color = "#000";
+        }
+      });
+    };
+  </script>
+</body>
+</html>

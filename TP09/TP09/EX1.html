@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>True or False Quiz</title>
+  <link rel="stylesheet" href="./EX1.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>True or False?</h1>
+    <p>The capital of Cambodia is Phnom Penh.</p>
+    <button class="true">True</button>
+    <button class="false">False</button>
+    <p class="feedback"></p>
+  </div>
+
+  <script>
+    const trueBtn = document.querySelector('.true');
+    const falseBtn = document.querySelector('.false');
+    const feedback = document.querySelector('.feedback');
+
+    trueBtn.addEventListener('click', function () {
+      feedback.textContent = '✅ Correct!';
+      feedback.style.color = 'green';
+    });
+
+    falseBtn.addEventListener('click', function () {
+      feedback.textContent = '❌ Incorrect!';
+      feedback.style.color = 'red';
+    });
+  </script>
+</body>
+</html>

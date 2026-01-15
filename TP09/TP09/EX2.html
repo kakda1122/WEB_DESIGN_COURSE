@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Live Word & Character Counter</h1>
+    <textarea class="inputText" style="width: 500px; height: 300px;" name="" id="" oninput="counting()"></textarea>
+    <div class="countword"></div>
+    <div class="countCharacter"></div>
+
+    <script>
+
+        function counting(){
+             let inputText= document.querySelector(".inputText").value;
+
+            let countCharacter = document.querySelector(".countCharacter");
+            countCharacter.innerHTML= "Characters:"+inputText.length;
+
+
+            const count = (inputText) => inputText.trim().split(/\s+/).length;
+
+            let countword = document.querySelector(".countword");
+            countword.innerHTML= "Words:"+count(inputText);
+
+            // console.log(count(s));
+        }
+       
+    </script>
+</body>
+</html>
