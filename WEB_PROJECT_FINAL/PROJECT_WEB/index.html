@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page</title>
+    <link rel="stylesheet" href="Css.css">
+    <link rel="icon" type="image/x-icon" href="/img/logoo_1_100x76-removebg-preview.png">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+    <script src="https://kit.fontawesome.com/f0669a497e.js" crossorigin="anonymous"></script>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+<section id="header">
+    <a href="#"><img src="image.png" class="logo" alt="Logo"></a>
+    <div>
+        <ul id="navbar">
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li id="lg-bag"><a href="Account.html"><i class="fa-solid fa-user" style="color: #000000;"></i></a></li>
+            <li id=""><i class="fas fa-shopping-cart" id="cart-icon" data-quantity="0" style="color: #000000;  cursor: pointer;"></i></li>
+             <a href="" id="close"><i class="fa-solid fa-xmark"></i></a>
+        </ul>
+        <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-message" id="loadingMessage">Processing your payment...</div>
+</div>
+        <div class="cart">
+            <h2 class="cart-title">Your Cart</h2>
+            <div class="cart-content">
+                <div class="cart-box"></div>
+            </div>
+            <div class="total">
+                <div class="total-title">Total</div>
+                <div class="total-price">$0</div>
+            </div>
+            <button type="button" class="btn-buy">Pay Now</button>
+            <i class='bx bx-x' id="close-cart"></i>
+        </div>
+        <div id="mobile">
+            <a href="Account.html"><i class="fa-solid fa-user" style="color: #000000;"></i></a>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </div>
+</section>
+
+<section id="hero">
+    <h4>Healthy Skin</h4>
+    <h2>With Our Skin-Care Products</h2>
+    <h1>Bloomz Beauty</h1>
+    <p>Up to 40% off on our products!</p>
+    <button onclick="location.href=''" class="button">Get Started</button>
+    <div class="container"></div>
+</section>
+
+<section id="product1" class="section-p1">
+    <h2>Special Promotions</h2>
+    <p>Up to 40% off products</p>
+    
+    <div class="pro-container">
+        <div class="pro">
+            <a href="Detail_Qaulity.html"><img src="F-image1.webp" class="product-img" alt="Product Image"></a>
+            <div class="des">
+                <span>Serum</span>
+                <h5 class="product-title">Skinceuticals Blemish + Age Defense</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4 class="price">$95</h4>
+            </div>
+            <i class="fa-solid fa-basket-shopping add-cart"></i>
+        </div>
+        <!-- Repeat for other products -->
+    <div class="pro">
+                    <a href="Detail_Qaulity.html"><img src="F-image2.webp" class="product-img"></a>
+                    <div class="des">
+                        <span>White Serum</span>
+                        <h5 class="product-title">Calm Rescue & Repair Intensive Moisturizer</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$35</h4>
+                    </div>
+                    <i class="fa-solid fa-basket-shopping add-cart"></i>
+                </div>
+                <div class="pro">
+                    <a href="Detail_Qaulity.html"><img src="F-image3.webp" class="product-img"></a>
+                    <div class="des">
+                        <span>Toner</span>
+                        <h5 class="product-title">Vita-C Glycolic</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$85</h4>
+                    </div>
+                    <i class="fa-solid fa-basket-shopping add-cart"></i>
+                </div>
+                <div class="pro">
+                   <a href="Detail_Qaulity.html"><img src="F-image4.webp" class="product-img"></a>
+                    <div class="des">
+                        <span>snow serum</span>
+                        <h5 class="product-title">white case</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$15</h4>
+                    </div>
+                    <a href="#"><i class="fa-solid fa-basket-shopping add-cart"></i></a>
+                </div>
+                <div class="pro">
+                    <a href="Detail_Qaulity.html"><img src="F-image6.webp" class="product-img"></a>
+                    <div class="des">
+                        <span>Sun scream</span>
+                        <h5 class="product-title">Sun protection 50+</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$15</h4>
+                    </div>
+                    <i class="fa-solid fa-basket-shopping add-cart"></i>
+                </div>
+                <div class="pro">
+                    <a href="Detail_Qaulity.html"><img src="F-image5.png" class="product-img"></a>
+                    <div class="des">
+                        <span>mini-toner</span>
+                        <h5 class="product-title">Fresh Soy Face Cleanser</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$60</h4>
+                    </div>
+                    <i class="fa-solid fa-basket-shopping add-cart"></i>
+                </div>
+                <div class="pro">
+                    <a href="Detail_Qaulity.html"><img src="F-image7.webp" class="product-img"></a>
+                    <div class="des">
+                        <span>Tea-treaca</span>
+                        <h5 class="product-title">Fenty Beauty Hydra Vizor Invisible Moisturizer SPF30</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$95</h4>
+                    </div>
+                    <i class="fa-solid fa-basket-shopping add-cart"></i>
+                </div>
+                <div class="pro">
+                   <a href="Detail_Qaulity.html"><img src="F-image8.webp" class="product-img"></a>
+                    <div class="des">
+                        <span>Fresh</span>
+                        <h5 class="product-title">Fresh Soy Face Cleanser</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$55</h4>
+                    </div>
+                    <i class="fa-solid fa-basket-shopping add-cart"></i>
+                </div>
+</section>
+
+<section id="banner" class="section-m1">
+    <div class="section2">
+        <div class="logo-banner">
+            <img src="Banner-image.jpg" alt="Banner">
+        </div>
+        <div class="title-Home">
+            <h1>Beauty Collection New Modern Design</h1>
+            <p>Emphasize the quality of our skincare products</p>
+            <div class="star">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="choose-Product">
+              <button>See all</button>
+            </div>
+        </div>
+        
+    </div>
+</section>
+       <section id="product1" class="section-p1">
+    <h2>NEW PRODUCTS </h2>
+    <p>NEW ARRIVALS</p>
+    <div class="pro-container">
+        <div class="pro">
+            <a href="Detail_Qaulity.html"><img src="F-image1.webp" class="product-img" alt="Product Image"></a>
+            <div class="des">
+                <span>Serum</span>
+                <h5 class="product-title">Skinceuticals Blemish + Age Defense</h5>
+                <div class="star">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4 class="price">$95</h4>
+            </div>
+            <i class="fa-solid fa-basket-shopping add-cart"></i>
+        </div>
+        <!-- Repeat for other products -->
+    <div class="pro">
+                    <a href="Detail_Qaulity.html"><img src="F-image2.webp" class="product-img"></a>
+                    <div class="des">
+                        <span>White Serum</span>
+                        <h5 class="product-title">Calm Rescue & Repair Intensive Moisturizer</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$35</h4>
+                    </div>
+                    <i class="fa-solid fa-basket-shopping add-cart"></i>
+                </div>
+                <div class="pro">
+                    <a href="Detail_Qaulity.html"><img src="F-image3.webp" class="product-img"></a>
+                    <div class="des">
+                        <span>Toner</span>
+                        <h5 class="product-title">Vita-C Glycolic</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$85</h4>
+                    </div>
+                    <i class="fa-solid fa-basket-shopping add-cart"></i>
+                </div>
+                <div class="pro">
+                   <a href="Detail_Qaulity.html"><img src="F-image4.webp" class="product-img"></a>
+                    <div class="des">
+                        <span>snow serum</span>
+                        <h5 class="product-title">white case</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$15</h4>
+                    </div>
+                    <a href="#"><i class="fa-solid fa-basket-shopping add-cart"></i></a>
+                </div>
+                <div class="pro">
+                    <a href="Detail_Qaulity.html"><img src="F-image6.webp" class="product-img"></a>
+                    <div class="des">
+                        <span>Sun scream</span>
+                        <h5 class="product-title">Sun protection 50+</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$15</h4>
+                    </div>
+                    <i class="fa-solid fa-basket-shopping add-cart"></i>
+                </div>
+                <div class="pro">
+                    <a href="Detail_Qaulity.html"><img src="F-image5.png" class="product-img"></a>
+                    <div class="des">
+                        <span>mini-toner</span>
+                        <h5 class="product-title">Fresh Soy Face Cleanser</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$60</h4>
+                    </div>
+                    <i class="fa-solid fa-basket-shopping add-cart"></i>
+                </div>
+                <div class="pro">
+                    <a href="Detail_Qaulity.html"><img src="F-image7.webp" class="product-img"></a>
+                    <div class="des">
+                        <span>Tea-treaca</span>
+                        <h5 class="product-title">Fenty Beauty Hydra Vizor Invisible Moisturizer SPF30</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$95</h4>
+                    </div>
+                    <i class="fa-solid fa-basket-shopping add-cart"></i>
+                </div>
+                <div class="pro">
+                   <a href="Detail_Qaulity.html"><img src="F-image8.webp" class="product-img"></a>
+                    <div class="des">
+                        <span>Fresh</span>
+                        <h5 class="product-title">Fresh Soy Face Cleanser</h5>
+                        <div class="star">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="price">$55</h4>
+                    </div>
+                    <i class="fa-solid fa-basket-shopping add-cart"></i>
+                </div>
+            </section>
+           <section>
+    <div class="grid-container-home">
+        <div class="grid-item-home item-1-home">
+            <img src="13d3eea9c294aa241ad727c60f4a8f0d.jpg" alt="Image 1">
+            <div class="overlay-text">NEW PRODUCTS FROM KOREA</div>
+            <div class="choose-Product">
+                <button>See all</button>
+            </div>
+            <div class="item-text">Description for Image 1</div> 
+        </div>
+        <div class="grid-item-home item-2-home">
+            <img src="c1.png" alt="Image 2">
+            <div class="overlay-text">BUY1 FREE1 </div>
+            <div class="choose-Product">
+                <button>See all</button>
+            </div>
+            <div class="item-text">Description for Image 2</div> 
+        </div>
+        <div class="grid-item-home item-3-home">
+            <img src="c2.png" alt="Image 3">
+            <div class="overlay-text">PRODUCT DISCOUNT</div>
+            <div class="choose-Product">
+                <button>See all</button>
+            </div>
+            <div class="item-text">Description for Image 3</div> 
+        </div>
+        <div class="grid-item-home item-4-home">
+            <img src="c3.png" alt="Image 4">
+            <div class="overlay-text">MID YEAR SALE</div>
+            <div class="choose-Product">
+                <button>See all</button>
+            </div>
+            <div class="item-text-img">Description for Image 4</div> 
+        </div>
+        <div class="grid-item-home item-5-home">
+            <img src="c4.png" alt="Image 5">
+            <div class="overlay-text">Popular Products</div>
+            <div class="choose-Product">
+                <button>See all</button>
+            </div>
+            <div class="item-text-img">Description for Image 5</div> 
+        </div>
+    </div>
+</section>
+<section class="footer-home">
+    <div class="footer-m3">
+       <img src="image.png" alt="Footer Image">
+         <div>
+            <a href="#" class="fa fa-facebook"></a>
+            <a href="#" class="fa fa-twitter"></a>
+            <a href="#" class="fa fa-instagram"></a>
+            <a href="#" class="fa fa-google"></a>
+            <h1 style="font-size: 20px;">Contact Us</h1>
+            <p>Email: Chheangkakda1897@gmail.com</p>
+            <p>Twitter: KAKDA1298</p>
+            <p>Facebook: Chheang Kakda</p>
+            <p>Instagram: Chheang_kakda</p>
+            <p>Phone: 0965841498</p>
+            
+        </div>
+        <div>
+            <p><strong>All our products from</strong></p>
+            <p>korea</p>
+            <p>USA</p>
+            <p>Australia</p>
+            <p>Cambodia</p>
+            <p>quality,special price,stay in beauty shop</p>
+        </div>
+        <div class="map">
+             <p><strong>Location</strong></p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d66898.86055339738!2d104.90204323826076!3d11.571893072199988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31095144cbdbf311%3A0x2588e1ac1787eb64!2sWat%20Phnom%20Daun%20Penh!5e0!3m2!1sen!2skh!4v1750861052426!5m2!1sen!2skh" width="300" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        <div class="register-home">
+            <p><strong>Register Now</strong></p>
+            <a href="register.html">
+    <button style="padding: 10px; background-color: #e74c3c; color: white; border: none; cursor: pointer;">
+        Sign Up
+    </button>
+</a>
+        </div>
+        </div>
+        </section>
+
+<script src="main.js"></script>
+<script src="script.js"></script>
+<script src="payment.js"></script>
+</body>
+</html>
