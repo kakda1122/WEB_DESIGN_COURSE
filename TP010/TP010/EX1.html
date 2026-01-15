@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.js"
+      integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+      crossorigin="anonymous"></script>
+    <title>Document</title>
+    <style>
+        body {
+            background-color: #f8f1f1;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        .result {
+            margin-top: 20px;
+            font-size: 24px;
+        }
+        .true, .false {
+            padding: 10px 20px;
+            border: none;
+            color: white;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .true {
+            background-color: green;
+        }
+        .false {
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>True or False?</h1>
+    <div>The capital of Cambodia is Phnom Penh</div>
+    <button class="true">True</button>
+    <button class="false">False</button>
+
+    <div class="result"></div>
+
+    <script>
+        $(".true").click(function(){
+            $(".result").text("Correct").css("color", "green");
+        });
+        $(".false").click(function(){
+            $(".result").text("Wrong").css("color", "red");
+        });
+    </script>
+</body>
+</html>
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script
+  src="https://code.jquery.com/jquery-3.7.1.js"
+  integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+  crossorigin="anonymous"></script>
+    <title>Document</title>
+
+</head>
+<body>
+    <div>The capital of cambodia is Phnom Penh</div>
+    <button onclick="clickOnTrue()">True</button>
+    <button class="false">False</button>
+
+    <div class="result">
+
+    </div>
+    <script>
+        function clickOnTrue(){
+            $(".result").text("Correct");
+            $(".result").css("color","green");
+        }
+        $(".false").click(function(){
+            $(".result").text("wrong");
+            $(".result").css("color","red");
+         
+        });
+    </script>
+</body>
+</html> -->

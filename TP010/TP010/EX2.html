@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script
+        src="https://code.jquery.com/jquery-3.7.1.js"
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+        crossorigin="anonymous"></script>
+    <title>Task Manager</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .CountTask {
+            margin-bottom: 10px;
+        }
+        .inputTask {
+            margin-right: 10px;
+        }
+        .task-item {
+            display: flex;
+            align-items: center;
+            margin: 5px 0;
+        }
+        .task-item span {
+            cursor: pointer;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="CountTask">All Task: 0</div>
+    <input class="inputTask" type="text" placeholder="Enter a new task">
+    <button onclick="createNewTask()">New Task</button>
+
+    <div class="allTask"></div>
+
+    <script>
+        function createNewTask() {
+            let inputTask = $(".inputTask").val().trim();
+
+            if (inputTask === "") {
+                alert("Please enter a task.");
+                return;
+            }
+
+            let newTask = $("<div></div>").addClass("task-item");
+
+            let trashIcon = $("<span></span>").text("🗑️").css("cursor", "pointer").click(function() {
+                newTask.remove();
+                updateTaskCount();
+            });
+
+            let checkBox = $("<input type='checkbox'>").click(updateTaskCount);
+
+            let taskLabel = $("<label></label>").text(inputTask);
+
+            newTask.append(trashIcon);
+            newTask.append(checkBox);
+            newTask.append(taskLabel);
+            $(".allTask").append(newTask);
+            $(".inputTask").val(""); // Clear the input field
+            updateTaskCount();
+        }
+
+        function updateTaskCount() {
+            let totalTasks = $(".allTask").children().length;
+            let completedTasks = $(".allTask input:checked").length;
+            let remainingTasks = totalTasks - completedTasks;
+
+            $(".CountTask").text("All Task: " + totalTasks + " | Completed: " + completedTasks + " | Remaining: " + remainingTasks);
+        }
+    </script>
+</body>
+</html>
