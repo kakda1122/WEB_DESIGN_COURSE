@@ -189,7 +189,7 @@ p {
     display: none;
 }
 #hero {
-    background-image: url("c608c9702ba36c6fe4d6f96f6a36a7af.jpg");
+    background-image: url("image/c608c9702ba36c6fe4d6f96f6a36a7af.jpg");
     height: 100vh; /* Full viewport height */
     width: 100%;
     background-size: cover; /* Ensures the image covers the section */
@@ -421,7 +421,7 @@ margin: 15px 0;
     height: 40vh;
     background-size: cover;
     background-position: center;
-    background-image: url("section.png");
+    background-image: url("image/section.png");
 }
 .section2{
     display: flex;
